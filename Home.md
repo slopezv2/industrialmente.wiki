@@ -1,4 +1,4 @@
-# Wiki de empresarialmente
+# Wiki de industrialmente
 
 ***
 
